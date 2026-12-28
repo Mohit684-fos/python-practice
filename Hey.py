@@ -1,9 +1,7 @@
 print("hey universe")
 
 """
-Smart Password Strength Checker
-Validates a user-provided password against standard security rules
-and provides actionable feedback until a strong password is entered.
+Smart Password Strength Checke.
 """
 
 
@@ -18,13 +16,13 @@ def check_password_strength(password: str) -> tuple[bool, list[str]]:
         tuple[bool, list[str]]: A boolean indicating if the password is strong,
                                 and a list of missing requirement messages.
     """
-    # Initialize validation flags
+    # Initialize validation 
     has_length = len(password) >= 8
     has_upper = False
     has_lower = False
     has_digit = False
 
-    # Inspect each character to update character-type flags
+    # Inspect each character and update 
     for char in password:
         if char.isupper():
             has_upper = True
