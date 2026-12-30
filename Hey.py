@@ -67,7 +67,7 @@ def main() -> None:
 if __name__ == "__main__":
     main()
 
-# nee practice topic 
+# new practice topic ( i/o related)
 import random
 
 def game():
