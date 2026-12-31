@@ -66,7 +66,9 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+#this password program is completed 
 
+# form here ther is new type of program get started 
 # new practice topic ( i/o related)
 import random
 
