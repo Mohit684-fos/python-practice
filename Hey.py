@@ -70,6 +70,7 @@ if __name__ == "__main__":
 
 # form here ther is new type of program get started 
 # new practice topic ( i/o related)
+# from this code we Store the highest random integer in highscore.txt 
 import random
 
 def game():
@@ -89,7 +90,7 @@ def game():
     if score > highscore:
         # Write the new high score in file
         with open("highscore.txt", "w") as f:
-            f.write(str(score))
+            f.write(str(score)) # str is important here 
             
     return score
 
