@@ -1,4 +1,5 @@
-# i/0 formate codes
+
+ #i/0 formate codes
 with open ("name.txt") as f:
 	lines = f.readlines()
 #	for line in file:
@@ -25,31 +26,8 @@ with open ("name.txt") as f:
 for name in sorted(names):
 	print(f"hello,{name}") # to make the sort in reverse order us sorted (name , reverse=ture )
  
- 
- 
- 
 print(	)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+# new formate task
 
 students=[]
 
@@ -128,5 +106,7 @@ with open("students1.csv","a") as f:
 	writer= csv.DictWriter(f,fieldnames= ["name","home"])
 	writer.writerow({"name": name,"home": home})	
 	
+
+
 
 
